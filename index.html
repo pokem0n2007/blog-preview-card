@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична №3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <img src="assets/images/Blog Image.png" alt="Blog illustration" class="card__image">
+
+    <div class="card__content">
+      <span class="card__tag">HTML & CSS</span>
+      <span class="card__date">Публікація 1 Вересня 2025</span>
+
+      <h2 class="card__title">Практична №3</h2>
+      <p class="card__text">
+        Мета практичної роботи полягає в тому, щоб налаштувати середовище розробки <strong>VS Code</strong>, 
+        а також реалізувати картку блогу для вдосконалення фундаментальних навичок з 
+        <strong>HTML та CSS</strong>.
+      </p>
+
+      <div class="card__author">
+        <img src="assets/images/Avatar1.png" alt="Author avatar" class="author__img">
+        <span class="author__name">&lt;Даниленко Юлія&gt;</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* Загальні стилі */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9d98d; /* фон як на макеті */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Картка */
+.card {
+  background: #fff;
+  max-width: 350px;
+  border-radius: 16px;
+  box-shadow: 6px 6px 0px #000;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Зображення */
+.card__image {
+  width: 100%;
+  display: block;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* Контент */
+.card__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Тег */
+.card__tag {
+  display: inline-block;
+  background: #f4ce73;
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Дата */
+.card__date {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Заголовок */
+.card__title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Текст */
+.card__text {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Автор */
+.card__author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.author__img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.author__name {
+  font-size: 12px;
+  font-weight: bold;
+}
